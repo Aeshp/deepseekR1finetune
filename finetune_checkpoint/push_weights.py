@@ -17,8 +17,8 @@ print(f"Loading model from {model_path}...")
 model, tokenizer = FastLanguageModel.from_pretrained(
     model_name=model_path,  # or use "Aeshp/deepseekfinetuned01" if pushing an existing HF model
     max_seq_length=2048,
-    dtype=torch.float16,
-    load_in_4bit=False,
+    dtype=None,
+    load_in_4bit=True,
     device_map="auto",
 )
 
